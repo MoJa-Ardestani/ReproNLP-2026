@@ -1,6 +1,8 @@
 # ReproNLP 2026 — Experiments
 
-**Paper:** *"Do AutoNuggetizer's Agreement Patterns Generalize to List-QA?"*
+**Paper:** [Do Nugget-Based Evaluation Patterns Generalize to List-QA?](https://aclanthology.org/2026.gem-main.84/) — MohammadJavad Ardestani, Ehsan Kamalloo, and Davood Rafiei. GEM 2026, pp. 1071–1081. [DOI](https://doi.org/10.18653/v1/2026.gem-main.84).
+
+This repository contains the experiments for a reproducibility study of AutoNuggetizer (Pradeep et al., SIGIR 2025). The study tests whether automated nugget-based evaluation findings transfer to list-style question answering, using seven RAG systems on QAMPARI. The paper reports comparisons of automatic and human evaluation, including the limitations of automatic nugget creation and assignment.
 
 
 ---
@@ -11,8 +13,7 @@
 # 1. Install dependencies (Python 3.9+)
 pip install -r requirements.txt
 
-# 2. Copy and fill in your API keys
-cp credentials.yaml.example credentials.yaml   # or set env vars directly
+# 2. Configure your provider API keys using the Credentials section below
 
 # 3. Run the full pipeline on a dataset
 python3 main_run_reproducibility.py \
@@ -194,7 +195,7 @@ python qra_plus_plus.py \
 
 ## Credentials
 
-API keys are **never committed**.  Provide them in either of two ways:
+Do not commit API keys.  Provide them in either of two ways:
 
 **Option A — `credentials.yaml`** (git-ignored):
 
